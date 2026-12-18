@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 228" width="1280" height="228" role="img" aria-label="Navaar · Event planner">
+  <title>Navaar · Event planner</title>
+  <defs><clipPath id="frame"><rect width="1280" height="228" rx="22"/></clipPath></defs>
+  <g clip-path="url(#frame)">
+<rect width="1280" height="228" fill="#282137"/>
+    <rect x="850" width="430" height="228" fill="#f9ebd5"/>
+    <g fill="#ff6038"><circle cx="979" cy="76" r="98"/><path d="M1150 0h130v91h-130z"/></g>
+    <path d="M850 97h230v131H850zM1150 110h130v118h-130z" fill="#6e1f3b"/>
+    <path d="M850 228l114-131 116 131z" fill="#eca946"/><path d="M1080 228V0h58v228z" fill="#282137"/>
+    <g fill="none" stroke="#f9ebd5" stroke-width="3"><path d="M1154 228 1280 111M1193 228l87-81M1232 228l48-45"/></g>
+    <path d="M785 0v228" stroke="#a696ac" stroke-width="2" stroke-dasharray="5 8"/><g fill="#fff8eb"><circle cx="785" cy="0" r="17"/><circle cx="785" cy="228" r="17"/></g>
+    <g transform="translate(48 50) scale(1.94)"><rect x="0" y="0" width="64" height="64" rx="12" fill="#282137"/><g transform="translate(10 10) scale(1.37)"><rect x="2" y="4" width="12" height="9" rx="0" fill="#faf8f2"/><rect x="2" y="16" width="7" height="12" rx="0" fill="#faf8f2"/><rect x="12" y="16" width="12" height="5" rx="0" fill="#faf8f2"/><rect x="12" y="24" width="8" height="4" rx="0" fill="#faf8f2"/><rect x="20" y="2" width="11" height="9" rx="0" fill="#ff6038"/></g></g>
+    <text x="194" y="146" fill="#fff8eb" font-family="Georgia, 'DejaVu Serif', serif" font-weight="bold" font-size="121" letter-spacing="-6">Navaar</text>
+    <text x="203" y="190" font-family="Arial, sans-serif" font-weight="bold" fill="#ff8d68" letter-spacing="6" font-size="19">EVENT PLANNER</text>
+  </g>
+</svg>

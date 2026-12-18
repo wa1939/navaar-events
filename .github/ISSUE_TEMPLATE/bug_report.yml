@@ -1,0 +1,30 @@
+name: Bug report
+description: Something does not work as documented
+labels: ["bug"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: Guest app, admin console, Edge Function, migrations, PWA, docs
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Steps to reproduce, expected vs actual. Include console/function logs (never secrets or personal data).
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      description: Browser/OS (mobile?), self-hosted or hosted Supabase, version/commit
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-flight
+      options:
+        - label: I followed docs/GETTING-STARTED.md and ran `supabase/setup.sql`
+        - label: I searched existing issues

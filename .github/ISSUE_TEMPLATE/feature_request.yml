@@ -1,0 +1,30 @@
+name: Feature request
+description: Propose a capability or improvement
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Who needs this and what they do today instead
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What should happen, where (guest app / admin console / docs), and any data model impact
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - Guest experience
+        - Admin console
+        - Authentication / SSO
+        - Notifications (push / e-mail)
+        - PWA / offline
+        - Database / Edge Functions
+        - Documentation
+    validations:
+      required: true

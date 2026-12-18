@@ -1,0 +1,24 @@
+<!doctype html>
+<!--
+  Navaar — fixture renderer (DEV / TEST ONLY)
+  Serves the real app (src/App.tsx) with the Supabase client aliased to an in-memory synthetic
+  dataset (src/fixtures/). Used by scripts/capture-features.mjs for product screenshots.
+  Never built into dist/ (only index.html is a build input) and never served in production.
+
+    npx vite --mode fixtures --port 4722
+    http://127.0.0.1:4722/fixtures.html?at=/today&role=guest&lang=ar
+-->
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Navaar — fixture renderer (dev/test only)</title>
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#0E2140" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/fixtures/main.tsx"></script>
+  </body>
+</html>

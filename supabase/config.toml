@@ -1,0 +1,28 @@
+project_id = "navaar-local"
+
+[functions]
+  [functions.auth-email-hook]
+    verify_jwt = false
+  [functions.process-email-queue]
+    verify_jwt = true
+  [functions.get-vapid-public-key]
+    verify_jwt = false
+  [functions.send-push-notification]
+    verify_jwt = false
+  [functions.schedule-reminders]
+    verify_jwt = false
+
+[functions.admin-create-user]
+verify_jwt = true
+
+[functions.invite-guest]
+verify_jwt = true
+
+[functions.request-password-reset]
+verify_jwt = true
+
+[functions.request-signup]
+verify_jwt = true
+
+[functions.save-push-subscription]
+verify_jwt = true

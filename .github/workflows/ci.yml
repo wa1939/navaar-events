@@ -1,0 +1,89 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+# Inert, clearly-not-a-key placeholders (no JWT shape). They only let Vite build and the
+# Supabase client initialise; every network call fails, which is exactly what the checks expect.
+# NOTE: VITE_AUTH_PROVIDERS is deliberately NOT set here — the production build must be
+# provider-less (the suite asserts "no SSO buttons when unset"); the SSO dev server gets it inline.
+env:
+  VITE_SUPABASE_URL: https://ci-placeholder.invalid
+  VITE_SUPABASE_PUBLISHABLE_KEY: ci-placeholder-not-a-key
+  VITE_SUPABASE_PROJECT_ID: ci-placeholder
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm test
+      - name: Build (PWA service worker + manifest)
+        run: npm run build
+      - name: Build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist
+          retention-days: 7
+
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - run: npm run build
+      - name: Fixture renderer must stay out of the production bundle
+        run: test ! -e dist/fixtures.html && ! grep -rl "fixture-session-not-a-token" dist/assets/ >/dev/null
+      - name: Start preview (:4173) and SSO dev server (:5174), wait until both answer
+        run: |
+          set -e
+          npx vite preview --port 4173 --strictPort --host 127.0.0.1 > /tmp/preview.log 2>&1 &
+          VITE_AUTH_PROVIDERS="google,microsoft,custom:acme:Acme SSO" npx vite --port 5174 --strictPort --host 127.0.0.1 > /tmp/sso-dev.log 2>&1 &
+          for port in 4173 5174; do
+            for i in $(seq 1 90); do
+              if curl -sf "http://127.0.0.1:${port}/login" > /dev/null; then echo "port ${port} ready after ${i}s"; break; fi
+              [ "$i" = "90" ] && { echo "port ${port} never became ready"; tail -50 "/tmp/$([ $port = 4173 ] && echo preview || echo sso-dev).log"; exit 1; }
+              sleep 1
+            done
+          done
+      - name: PWA verification — full (RTL/LTR, SW, push, click, offline navigations, SSO buttons)
+        run: node scripts/verify-browser.mjs http://127.0.0.1:4173 --full
+        env:
+          SSO_BASE: http://127.0.0.1:5174
+      - name: Browser screenshots (generated, not tracked)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: browser-screenshots
+          path: artifacts/browser/*.png
+          retention-days: 7
+
+  secrets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: gitleaks (full history, redacted)
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

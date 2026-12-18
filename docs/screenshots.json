@@ -1,0 +1,1384 @@
+{
+  "browser": "Chromium (Playwright), local app",
+  "device_scale_factor": 1.25,
+  "screenshots": [
+    {
+      "file": "assets/features/phone-plan-wide.png",
+      "section": "Planning a day",
+      "caption": "See the date, unread count and important notices",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Fhome&role=guest&lang=en",
+      "route_shown": "/home",
+      "sha256": "40d49383ecc6d95d01a33fcc3baebc0ff44a1a854e89166b91e2ada80d59d33c"
+    },
+    {
+      "file": "assets/features/phone-plan-alerts.png",
+      "section": "Planning a day",
+      "caption": "Scroll to the host’s dress note and day details",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Fhome&role=guest&lang=en",
+      "route_shown": "/home",
+      "sha256": "0f837c7d8325caf12d38b79e1289118c83a0c94237179e5394a4e3108be9deb7"
+    },
+    {
+      "file": "assets/features/today-ar.png",
+      "section": "Planning a day",
+      "caption": "Separate required and chosen sessions in Arabic",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "ar",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Ftoday&role=guest&lang=ar",
+      "route_shown": "/today",
+      "sha256": "b23565ae71a583b6d1de8045b104e9cf340584562c199fdf5756dd20da1b72b7"
+    },
+    {
+      "file": "assets/features/today-en.png",
+      "section": "Planning a day",
+      "caption": "Find the room and time of a saved workshop",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Ftoday&role=guest&lang=en",
+      "route_shown": "/today",
+      "sha256": "c80d7e02bdcf11885f694a083385f2a2180005eaff73d3612646f2cc1da1ddf8"
+    },
+    {
+      "file": "assets/features/phone-programme-all.png",
+      "section": "Planning a day",
+      "caption": "Switch to Full day to include sessions outside your agenda",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Fhome&role=guest&lang=en",
+      "route_shown": "/home",
+      "sha256": "37d49eed8b0b89f86a0f96827e9ee19728f0b324d6b37690f302a06d8ccf5fc4"
+    },
+    {
+      "file": "assets/features/journey-en.png",
+      "section": "Planning a day",
+      "caption": "Review the programme across all days",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Fjourney&role=guest&lang=en",
+      "route_shown": "/journey",
+      "sha256": "609451af1717d6ee23d371653081348113177e789e89204143ee1825ecc4b732"
+    },
+    {
+      "file": "assets/features/qr-checkin.png",
+      "section": "Planning a day",
+      "caption": "Open Attendance QR at the session door — sample code only",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Fhome&role=guest&lang=en",
+      "route_shown": "/home",
+      "sha256": "ac655dfa8ef905a5e308336ca0985a8c9b990afd35a175b64b368f79f60d077f"
+    },
+    {
+      "file": "assets/features/plan-before.png",
+      "section": "Planning a day",
+      "caption": "Before opening day, check the countdown",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        2518
+      ],
+      "entry": "/fixtures.html?at=%2Fhome&role=guest&lang=en&now=2027-09-08T10:00:00Z",
+      "route_shown": "/home",
+      "sha256": "8402df6a65266a8308760c6759d41ffe056273282721fc4fbfa64531845504c3"
+    },
+    {
+      "file": "assets/features/plan-ar.png",
+      "section": "Planning a day",
+      "caption": "Read the full Plan page in Arabic",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "ar",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        2636
+      ],
+      "entry": "/fixtures.html?at=%2Fhome&role=guest&lang=ar",
+      "route_shown": "/home",
+      "sha256": "dfac0f4d7b1ce0873ac3a152eff77588f154134b04f4243dbeb7dd954607082f"
+    },
+    {
+      "file": "assets/features/plan-en.png",
+      "section": "Planning a day",
+      "caption": "Scroll through the complete personal plan",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        2660
+      ],
+      "entry": "/fixtures.html?at=%2Fhome&role=guest&lang=en",
+      "route_shown": "/home",
+      "sha256": "de55a3b09f2ebc0517f299e279705437e7f2b5929f8ce9a4f9600f01dc5614a8"
+    },
+    {
+      "file": "assets/features/schedule-mobile.png",
+      "section": "Booking a session",
+      "caption": "Browse the programme at narrow phone width",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        360,
+        844
+      ],
+      "image_px": [
+        450,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Fschedule&role=guest&lang=en",
+      "route_shown": "/schedule",
+      "sha256": "c4cb9c8867dc8211ae7301666de2611698fc219f42e49069d846f39868a2a8a9"
+    },
+    {
+      "file": "assets/features/schedule-program-ar.png",
+      "section": "Booking a session",
+      "caption": "Explore a day and its filters in Arabic",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "ar",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Fschedule&role=guest&lang=ar",
+      "route_shown": "/schedule",
+      "sha256": "4a300214e285b122032dc4eab0c5f55385c6f499150b5c90e982fe3c5308decf"
+    },
+    {
+      "file": "assets/features/phone-seating.png",
+      "section": "Booking a session",
+      "caption": "Expand Print your first zine to see interest and booking controls",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Fschedule&role=guest&lang=en",
+      "route_shown": "/schedule",
+      "sha256": "e89aeb21715f09c8cc3c4dd6df662e23b9f16d932b7e41c44fe091db55debdc5"
+    },
+    {
+      "file": "assets/features/waitlist.png",
+      "section": "Booking a session",
+      "caption": "Open Printing on fabric when all seats are taken",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Fschedule&role=guest&lang=en",
+      "route_shown": "/schedule",
+      "sha256": "a8f08d6368b5cb878b0dd1ebce90892751ee9b6c362803a974c189b77bc65a83"
+    },
+    {
+      "file": "assets/features/phone-tracks.png",
+      "section": "Booking a session",
+      "caption": "Join the local waitlist and see your position, not a confirmed seat",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Fschedule&role=guest&lang=en",
+      "route_shown": "/schedule",
+      "sha256": "e0b77f931cff5cf7512c805b525bee90ed2f2305d201b2c36d6ff80bf8c418f9",
+      "interaction": "Open Printing on fabric, select Join waitlist. This changes only the in-memory example."
+    },
+    {
+      "file": "assets/features/phone-admin-queue.png",
+      "section": "Booking a session",
+      "caption": "Select Printing on fabric in Live lists — initial host view before the local join",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "en",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Fadmin%2Flive-lists&role=admin&lang=en",
+      "route_shown": "/admin/live-lists",
+      "sha256": "fbeef5fcfbf5fa12a58a177f18e09d73cef5707a5363a238f8d311d4881ff327",
+      "interaction": "Select Printing on fabric in Live lists."
+    },
+    {
+      "file": "assets/features/phone-group-hours.png",
+      "section": "Booking a session",
+      "caption": "Expand Group hours for dedicated time slots",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Fschedule&role=guest&lang=en",
+      "route_shown": "/schedule",
+      "sha256": "24282ecb7e895396516ba31a96b125fff50804ead4712cddd068f5dafe3108f2"
+    },
+    {
+      "file": "assets/features/phone-tournaments.png",
+      "section": "Booking a session",
+      "caption": "Browse team and individual competitions",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Fschedule%3Ftab%3Dtournaments&role=guest&lang=en",
+      "route_shown": "/schedule",
+      "sha256": "2624fc12f159b697414f6260c8c21a277a9cd21d7cf48ca904b33fe2ecd7acb4"
+    },
+    {
+      "file": "assets/features/notifications-en.png",
+      "section": "Push and inbox",
+      "caption": "Allow push notifications and read previous announcements",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Fnotifications&role=guest&lang=en",
+      "route_shown": "/notifications",
+      "sha256": "3d26538091bc066a3088e42053c2e99a528c26f7e9d1b671c016f29b096059c0"
+    },
+    {
+      "file": "assets/features/notifications-ar.png",
+      "section": "Push and inbox",
+      "caption": "Find the same opt-in and inbox in Arabic",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "ar",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Fnotifications&role=guest&lang=ar",
+      "route_shown": "/notifications",
+      "sha256": "35cb427a6fbdd2861e01e07b8ad7547cf90bbac28b3ea67e7f146d26e165d505"
+    },
+    {
+      "file": "assets/features/phone-admin-notifications-en.png",
+      "section": "Push and inbox",
+      "caption": "Draft a bilingual update with high priority — unsent",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "en",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Fadmin%2Fnotifications&role=admin&lang=en",
+      "route_shown": "/admin/notifications",
+      "sha256": "abf18719759d626f87f6b8ca82a212b254903c8666385163596fbab7c2cdf851",
+      "interaction": "Type both titles and messages, select Update and High Priority; leave the draft unsent."
+    },
+    {
+      "file": "assets/features/directory.png",
+      "section": "At the venue",
+      "caption": "Open Directory for event services and support",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Fmore&role=guest&lang=en",
+      "route_shown": "/more",
+      "sha256": "7976b1bfdc0fb857a8d3445229cce9efee077f98e3c40fdb15b80f8596ba0380"
+    },
+    {
+      "file": "assets/features/room-reveal-en.png",
+      "section": "At the venue",
+      "caption": "Look up an assigned table, zone and location",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Froom&role=guest&lang=en",
+      "route_shown": "/room",
+      "sha256": "04befc8ae6a6440bc87591326a4e740725ca5b2a1752cd18fcaa9c71e4b243f7"
+    },
+    {
+      "file": "assets/features/restaurants-ar.png",
+      "section": "At the venue",
+      "caption": "Choose a day for food and reservations",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "ar",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Frestaurants&role=guest&lang=ar",
+      "route_shown": "/restaurants",
+      "sha256": "03c1193d11b7b5528f2b08b89e1df3c9e976ccb56c1ebcc072840efd7192c940"
+    },
+    {
+      "file": "assets/features/tickets-ar.png",
+      "section": "At the venue",
+      "caption": "Check personal travel details and assigned passes",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "ar",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Ftickets&role=guest&lang=ar",
+      "route_shown": "/tickets",
+      "sha256": "6108e276fa4fad7c66cf5bd4f6f2fe7ce3f14b4c5785182bc2af18add9f94afe"
+    },
+    {
+      "file": "assets/features/people.png",
+      "section": "At the venue",
+      "caption": "Browse the attendee directory in Arabic",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "ar",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Fpeers&role=guest&lang=ar",
+      "route_shown": "/peers",
+      "sha256": "99c50bf03aa23aee07bd05900fbf47fe51d0210db722e6972e1f5ebcbeae2883"
+    },
+    {
+      "file": "assets/features/benefits.png",
+      "section": "At the venue",
+      "caption": "Review available services and perks",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Fbenefits&role=guest&lang=en",
+      "route_shown": "/benefits",
+      "sha256": "c3c555109a0878b05514f8c03b2854814a9769c1f2f1552b30bae9ae932d89ae"
+    },
+    {
+      "file": "assets/features/help.png",
+      "section": "At the venue",
+      "caption": "Find the support team",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Fsupport&role=guest&lang=en",
+      "route_shown": "/support",
+      "sha256": "736f720139720753116b6775c84ecfd8237bdd35036a8fe98810d295445e61a6"
+    },
+    {
+      "file": "assets/features/shared-gallery.png",
+      "section": "At the venue",
+      "caption": "Open shared photos before the first upload",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Fmemories&role=guest&lang=en",
+      "route_shown": "/memories",
+      "sha256": "1c694c4fc01fecf7745fcacaca7cc52725d103f3a2b0e73b3b5c0028b31954d2"
+    },
+    {
+      "file": "assets/features/phone-splash-en.png",
+      "section": "Sign in on a phone",
+      "caption": "Check the event dates before signing in",
+      "render": "production build, signed out",
+      "role": "signed out",
+      "language": "en",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/",
+      "route_shown": "/",
+      "sha256": "57326ef4a66f9cf01a38a556fe8a6757d96041405da4bbfd1eb94431c5230d60"
+    },
+    {
+      "file": "assets/features/splash-ar.png",
+      "section": "Sign in on a phone",
+      "caption": "Open the event in Arabic",
+      "render": "production build, signed out",
+      "role": "signed out",
+      "language": "ar",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/",
+      "route_shown": "/",
+      "sha256": "4ef4eb5959e8673366048f1b737194ce8ada40487a14dd73dfab70e7fff7bb43"
+    },
+    {
+      "file": "assets/features/phone-login-en.png",
+      "section": "Sign in on a phone",
+      "caption": "Sign in by email",
+      "render": "production build, signed out",
+      "role": "signed out",
+      "language": "en",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/login",
+      "route_shown": "/login",
+      "sha256": "e325b56b673477b58e2c7b1911099bf257a02a80a0368b4e26e73db1613f011b"
+    },
+    {
+      "file": "assets/features/login-ar.png",
+      "section": "Sign in on a phone",
+      "caption": "Arabic sign-in form",
+      "render": "production build, signed out",
+      "role": "signed out",
+      "language": "ar",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/login",
+      "route_shown": "/login",
+      "sha256": "d92b284c9f2d4b37cbc6630e865714edb8953000ef67fcaa52eede00851e293b"
+    },
+    {
+      "file": "assets/features/phone-sso-login-en.png",
+      "section": "Sign in on a phone",
+      "caption": "See the configured provider buttons",
+      "render": "development sign-in, providers configured",
+      "role": "signed out",
+      "language": "en",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/login",
+      "route_shown": "/login",
+      "sha256": "3735d03a456fe5c133800e2a14f08bdd6f96984de5659d48bfdc5409c503508e"
+    },
+    {
+      "file": "assets/features/sso-login-ar.png",
+      "section": "Sign in on a phone",
+      "caption": "Choose a provider in Arabic",
+      "render": "development sign-in, providers configured",
+      "role": "signed out",
+      "language": "ar",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/login",
+      "route_shown": "/login",
+      "sha256": "45fc100d3f883ea4a7f895dca4a3bd3d280f553bb481d1fa105ac57f81a98b5f"
+    },
+    {
+      "file": "assets/features/sso-login-mobile-ar.png",
+      "section": "Sign in on a phone",
+      "caption": "Compare the sign-in options on a narrow phone",
+      "render": "development sign-in, providers configured",
+      "role": "signed out",
+      "language": "ar",
+      "viewport_css_px": [
+        360,
+        844
+      ],
+      "image_px": [
+        450,
+        1055
+      ],
+      "entry": "/login",
+      "route_shown": "/login",
+      "sha256": "30a7ddf3c1d76822124410ee68e03dd3fde816d2f9427edacdf82f21f2c79616"
+    },
+    {
+      "file": "assets/features/admin-guard-guest.png",
+      "section": "Sign in on a phone",
+      "caption": "Request the host desk as an attendee and return to Plan — navigation check only",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        412,
+        844
+      ],
+      "image_px": [
+        515,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Fadmin&role=guest&lang=en",
+      "route_shown": "/home",
+      "sha256": "4f3e59aa3c219b82b554832711b26ea662073c6b67de55ec20e5c929f91f28e9"
+    },
+    {
+      "file": "assets/features/phone-admin-dashboard-en.png",
+      "section": "Running the event",
+      "caption": "Check the host overview on a phone",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "en",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Fadmin&role=admin&lang=en",
+      "route_shown": "/admin",
+      "sha256": "708dc759cb5cc22fe5f0651a0471fea66a9bbc68077dadb8b9c73f91943a5a93"
+    },
+    {
+      "file": "assets/features/phone-admin-attendance.png",
+      "section": "Running the event",
+      "caption": "Open attendance for a session before scanning",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "en",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/fixtures.html?at=%2Fadmin%2Fattendance&role=admin&lang=en",
+      "route_shown": "/admin/attendance",
+      "sha256": "b32636db79163d470cd303969e0bc92e49d4b4dbd8e238a4af2d69800f6f1417"
+    },
+    {
+      "file": "assets/features/admin-dashboard-en.png",
+      "section": "Running the event",
+      "caption": "Prepare the day from the full host desk",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "en",
+      "viewport_css_px": [
+        1440,
+        940
+      ],
+      "image_px": [
+        1800,
+        1175
+      ],
+      "entry": "/fixtures.html?at=%2Fadmin&role=admin&lang=en",
+      "route_shown": "/admin",
+      "sha256": "9bdb84ca8beb8d7f5b84c83b09cf8d794a3eaf3c883482ca70e8e541e4c5207b"
+    },
+    {
+      "file": "assets/features/admin-schedule-ar.png",
+      "section": "Running the event",
+      "caption": "Edit the bilingual programme from the Arabic desk",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "ar",
+      "viewport_css_px": [
+        1440,
+        940
+      ],
+      "image_px": [
+        1800,
+        1175
+      ],
+      "entry": "/fixtures.html?at=%2Fadmin%2Fschedule&role=admin&lang=ar",
+      "route_shown": "/admin/schedule",
+      "sha256": "12e5fe0e1f36a04634dcb9a48144008e0da58e590ef14ff228f5f35da340e189"
+    },
+    {
+      "file": "assets/features/admin-queue.png",
+      "section": "Running the event",
+      "caption": "Read the confirmed list and waiting list before the demo join",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "en",
+      "viewport_css_px": [
+        1260,
+        940
+      ],
+      "image_px": [
+        1575,
+        1175
+      ],
+      "entry": "/fixtures.html?at=%2Fadmin%2Flive-lists&role=admin&lang=en",
+      "route_shown": "/admin/live-lists",
+      "sha256": "4d45449764be768610819b5c3071d350526186e5614b6094b30c3a90d6a0b24a",
+      "interaction": "Select Printing on fabric in Live lists."
+    },
+    {
+      "file": "assets/features/admin-live-lists-en.png",
+      "section": "Running the event",
+      "caption": "Select another activity in Live lists",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "en",
+      "viewport_css_px": [
+        1440,
+        940
+      ],
+      "image_px": [
+        1800,
+        1175
+      ],
+      "entry": "/fixtures.html?at=%2Fadmin%2Flive-lists&role=admin&lang=en",
+      "route_shown": "/admin/live-lists",
+      "sha256": "6a0ec0d54b4e9b080eeda17f6031c2151833aa4ef69c2bbede931b1f66bca5cd"
+    },
+    {
+      "file": "assets/features/admin-guests.png",
+      "section": "Running the event",
+      "caption": "Review invited attendees",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "en",
+      "viewport_css_px": [
+        1400,
+        940
+      ],
+      "image_px": [
+        1750,
+        1175
+      ],
+      "entry": "/fixtures.html?at=%2Fadmin%2Fguests&role=admin&lang=en",
+      "route_shown": "/admin/guests",
+      "sha256": "1dc9914b53e50ab99e17607d1bc9e5ee9d3dbfae72830a88d78b6cf066c7b1ef"
+    },
+    {
+      "file": "assets/features/admin-profiles.png",
+      "section": "Running the event",
+      "caption": "Find activated profiles",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "en",
+      "viewport_css_px": [
+        1400,
+        940
+      ],
+      "image_px": [
+        1750,
+        1175
+      ],
+      "entry": "/fixtures.html?at=%2Fadmin%2Fprofiles&role=admin&lang=en",
+      "route_shown": "/admin/profiles",
+      "sha256": "e280558692602bd75834c9db800be402affc1dbc90a43e74a5f58c62e593aaab"
+    },
+    {
+      "file": "assets/features/admin-attendance.png",
+      "section": "Running the event",
+      "caption": "Compare the roster count with check-ins",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "en",
+      "viewport_css_px": [
+        1400,
+        940
+      ],
+      "image_px": [
+        1750,
+        1175
+      ],
+      "entry": "/fixtures.html?at=%2Fadmin%2Fattendance&role=admin&lang=en",
+      "route_shown": "/admin/attendance",
+      "sha256": "878c18252eaf40d5aab435291148bcac6932f7d220e27d694b5a08e01215943c"
+    },
+    {
+      "file": "assets/features/admin-notifications-en.png",
+      "section": "Running the event",
+      "caption": "Check the bilingual draft and previous updates — unsent",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "en",
+      "viewport_css_px": [
+        1440,
+        940
+      ],
+      "image_px": [
+        1800,
+        1175
+      ],
+      "entry": "/fixtures.html?at=%2Fadmin%2Fnotifications&role=admin&lang=en",
+      "route_shown": "/admin/notifications",
+      "sha256": "f06535b123485c279717be787eae2fd06e1f6284a0dcf03156ae22ec2341c4d4",
+      "interaction": "Type both titles and messages, select Update and High Priority; leave the draft unsent."
+    },
+    {
+      "file": "assets/features/admin-rooms-ar.png",
+      "section": "Running the event",
+      "caption": "Review assigned and excluded spaces in Arabic",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "ar",
+      "viewport_css_px": [
+        1440,
+        940
+      ],
+      "image_px": [
+        1800,
+        1175
+      ],
+      "entry": "/fixtures.html?at=%2Fadmin%2Frooms&role=admin&lang=ar",
+      "route_shown": "/admin/rooms",
+      "sha256": "5a4b8896a9bf58a5a4e528a1b6dfd9e269f419e01ba26a924d1f1c4f25288d01"
+    },
+    {
+      "file": "assets/features/admin-dress-code.png",
+      "section": "Running the event",
+      "caption": "Check day-specific venue notes",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "en",
+      "viewport_css_px": [
+        1400,
+        940
+      ],
+      "image_px": [
+        1750,
+        1175
+      ],
+      "entry": "/fixtures.html?at=%2Fadmin%2Fdress-code&role=admin&lang=en",
+      "route_shown": "/admin/dress-code",
+      "sha256": "1f5ad2b98375c47e287793bcdb4e3c4cbf7bd87e988755cdd9eb18e484c691a6"
+    },
+    {
+      "file": "assets/features/admin-restaurants.png",
+      "section": "Running the event",
+      "caption": "Manage dining capacity and bookings by night",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "en",
+      "viewport_css_px": [
+        1400,
+        940
+      ],
+      "image_px": [
+        1750,
+        1175
+      ],
+      "entry": "/fixtures.html?at=%2Fadmin%2Frestaurants&role=admin&lang=en",
+      "route_shown": "/admin/restaurants",
+      "sha256": "4fce0c3d4eaa6ccc093682332d94b6afe2728726325424a2ede6d30a5c6e45b7"
+    },
+    {
+      "file": "assets/features/admin-group-hours.png",
+      "section": "Running the event",
+      "caption": "Manage dedicated group times",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "en",
+      "viewport_css_px": [
+        1400,
+        940
+      ],
+      "image_px": [
+        1750,
+        1175
+      ],
+      "entry": "/fixtures.html?at=%2Fadmin%2Fgroup-hours&role=admin&lang=en",
+      "route_shown": "/admin/group-hours",
+      "sha256": "7d9f354de0a7b74f2693c6f0fe5162550fe1858f290f343dd5e48882e3f6a7ef"
+    },
+    {
+      "file": "assets/features/admin-flight-tickets.png",
+      "section": "Running the event",
+      "caption": "Check which attendees have assigned documents",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "en",
+      "viewport_css_px": [
+        1400,
+        940
+      ],
+      "image_px": [
+        1750,
+        1175
+      ],
+      "entry": "/fixtures.html?at=%2Fadmin%2Fflight-tickets&role=admin&lang=en",
+      "route_shown": "/admin/flight-tickets",
+      "sha256": "eb79e874bfdcdcc306d0d7e4f6d98df02236375692ba16d6ed0b5dc3654e5b0c"
+    },
+    {
+      "file": "assets/features/admin-tournaments.png",
+      "section": "Running the event",
+      "caption": "Manage competitions and registrations",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "en",
+      "viewport_css_px": [
+        1400,
+        940
+      ],
+      "image_px": [
+        1750,
+        1175
+      ],
+      "entry": "/fixtures.html?at=%2Fadmin%2Ftournaments&role=admin&lang=en",
+      "route_shown": "/admin/tournaments",
+      "sha256": "857c91fe1e0a8a9b48ec53f5a7177a570859a6fdedeb05f2bb851a8695880c54"
+    },
+    {
+      "file": "assets/features/admin-ratings.png",
+      "section": "Running the event",
+      "caption": "Choose a feedback category before ratings arrive",
+      "render": "development preview with fictional data",
+      "role": "admin",
+      "language": "en",
+      "viewport_css_px": [
+        1400,
+        940
+      ],
+      "image_px": [
+        1750,
+        1175
+      ],
+      "entry": "/fixtures.html?at=%2Fadmin%2Fratings&role=admin&lang=en",
+      "route_shown": "/admin/ratings",
+      "sha256": "d53f02df2ceead1664390c36ea60fa2deb6cd3d3d968d5203b0ccb08cbd004ba"
+    },
+    {
+      "file": "assets/features/plan-wide.png",
+      "section": "Larger views",
+      "caption": "Read the complete personal plan on desktop",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        1400,
+        940
+      ],
+      "image_px": [
+        1750,
+        2269
+      ],
+      "entry": "/fixtures.html?at=%2Fhome&role=guest&lang=en",
+      "route_shown": "/home",
+      "sha256": "3470941603d605fb1041fef2fcc6a6e27318765fb6e912c75cdceae29f30eb56"
+    },
+    {
+      "file": "assets/features/plan-alerts.png",
+      "section": "Larger views",
+      "caption": "Review notices and day notes together",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        1240,
+        940
+      ],
+      "image_px": [
+        1550,
+        2269
+      ],
+      "entry": "/fixtures.html?at=%2Fhome&role=guest&lang=en",
+      "route_shown": "/home",
+      "sha256": "6c8aa39d6f0c6a5f3b74479ded37c9324072d16c7b609995c061877bb813c2c5"
+    },
+    {
+      "file": "assets/features/programme-all.png",
+      "section": "Larger views",
+      "caption": "Compare the full timetable with saved sessions",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        1270,
+        940
+      ],
+      "image_px": [
+        1588,
+        1175
+      ],
+      "entry": "/fixtures.html?at=%2Fhome&role=guest&lang=en",
+      "route_shown": "/home",
+      "sha256": "48de37db58027ebf56426a1428bfdfe4b6c9b5545fef4d2aa3d2f15427e09b99"
+    },
+    {
+      "file": "assets/features/explore.png",
+      "section": "Larger views",
+      "caption": "Open a programme item for details and actions",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        1350,
+        940
+      ],
+      "image_px": [
+        1688,
+        2423
+      ],
+      "entry": "/fixtures.html?at=%2Fschedule&role=guest&lang=en",
+      "route_shown": "/schedule",
+      "sha256": "118a6453f5e8b41d364ec1cd608d2e878cef2fc2f1669abde373d0d4204d4eb5"
+    },
+    {
+      "file": "assets/features/seating.png",
+      "section": "Larger views",
+      "caption": "Review seat availability and interest choices",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        1300,
+        940
+      ],
+      "image_px": [
+        1625,
+        2423
+      ],
+      "entry": "/fixtures.html?at=%2Fschedule&role=guest&lang=en",
+      "route_shown": "/schedule",
+      "sha256": "7eeb75e4cbdc3b90a9d6f083b2c8e4e90ca328990f1752b6bc90efd66f4f78d5"
+    },
+    {
+      "file": "assets/features/tracks.png",
+      "section": "Larger views",
+      "caption": "Compare same-time tracks, one of them full",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        1280,
+        940
+      ],
+      "image_px": [
+        1600,
+        2365
+      ],
+      "entry": "/fixtures.html?at=%2Fschedule&role=guest&lang=en",
+      "route_shown": "/schedule",
+      "sha256": "ba5d2a9555a753b29bafae43b0ac9c0b68515d083167b78d73bdb25e31e1f4ad"
+    },
+    {
+      "file": "assets/features/group-hours.png",
+      "section": "Larger views",
+      "caption": "Review group times alongside the programme",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        1150,
+        940
+      ],
+      "image_px": [
+        1438,
+        2386
+      ],
+      "entry": "/fixtures.html?at=%2Fschedule&role=guest&lang=en",
+      "route_shown": "/schedule",
+      "sha256": "fee056471049e341a0ae529e0d1167f5212471d0a4b03f011e007df3ef02da7f"
+    },
+    {
+      "file": "assets/features/tournaments.png",
+      "section": "Larger views",
+      "caption": "Check upcoming solo and team competitions",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        1200,
+        940
+      ],
+      "image_px": [
+        1500,
+        1175
+      ],
+      "entry": "/fixtures.html?at=%2Fschedule%3Ftab%3Dtournaments&role=guest&lang=en",
+      "route_shown": "/schedule",
+      "sha256": "e9369f0467ee03326cfb951ebcf833cd981d18d34667ab4f21791717a4eacb0d"
+    },
+    {
+      "file": "assets/features/push-settings.png",
+      "section": "Larger views",
+      "caption": "Review push permission controls on desktop",
+      "render": "development preview with fictional data",
+      "role": "guest",
+      "language": "en",
+      "viewport_css_px": [
+        1120,
+        940
+      ],
+      "image_px": [
+        1400,
+        1175
+      ],
+      "entry": "/fixtures.html?at=%2Fnotifications&role=guest&lang=en",
+      "route_shown": "/notifications",
+      "sha256": "2293474f53df569b8cfd8d06978abae3a2ea25ebb38ac656ffae66c30f6444a2"
+    },
+    {
+      "file": "assets/features/splash-en.png",
+      "section": "Larger views",
+      "caption": "Read the event introduction",
+      "render": "production build, signed out",
+      "role": "signed out",
+      "language": "en",
+      "viewport_css_px": [
+        1350,
+        940
+      ],
+      "image_px": [
+        1688,
+        1175
+      ],
+      "entry": "/",
+      "route_shown": "/",
+      "sha256": "2d3afbde08fa3f67936881c3c89893db8a378b0a015098dcc41f1f1f6a3308ca"
+    },
+    {
+      "file": "assets/features/login-en.png",
+      "section": "Larger views",
+      "caption": "Sign in without configured SSO",
+      "render": "production build, signed out",
+      "role": "signed out",
+      "language": "en",
+      "viewport_css_px": [
+        1350,
+        940
+      ],
+      "image_px": [
+        1688,
+        1175
+      ],
+      "entry": "/login",
+      "route_shown": "/login",
+      "sha256": "1e0a321cee25e19943bf3a803539c5d56aad814eb00ee2e6ff52db82323f8026"
+    },
+    {
+      "file": "assets/features/sso-login-desktop-en.png",
+      "section": "Larger views",
+      "caption": "Compare optional sign-in providers",
+      "render": "development sign-in, providers configured",
+      "role": "signed out",
+      "language": "en",
+      "viewport_css_px": [
+        1320,
+        940
+      ],
+      "image_px": [
+        1650,
+        1175
+      ],
+      "entry": "/login",
+      "route_shown": "/login",
+      "sha256": "49aaaf839ca88e500f8485218538e311aa511f27634b7817641afcfb184a0568"
+    },
+    {
+      "file": "assets/features/sso-login-en.png",
+      "section": "Larger views",
+      "caption": "Review SSO at a wider viewport",
+      "render": "development sign-in, providers configured",
+      "role": "signed out",
+      "language": "en",
+      "viewport_css_px": [
+        1350,
+        940
+      ],
+      "image_px": [
+        1688,
+        1175
+      ],
+      "entry": "/login",
+      "route_shown": "/login",
+      "sha256": "929236982afa012de24439b057f5c3ee9a3c39a3b2ea9100c4b4481d881bcde7"
+    },
+    {
+      "file": "assets/features/sso-mixed-en-390.png",
+      "section": "Sign-in configurations",
+      "caption": "Google, Microsoft and Okta next to email sign-in",
+      "render": "production build, signed out",
+      "role": "signed out",
+      "language": "en",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/login",
+      "route_shown": "/login",
+      "configuration": {
+        "VITE_AUTH_PROVIDERS": "google,azure,custom:okta:Okta",
+        "VITE_AUTH_SCOPES": "openid email profile",
+        "VITE_AUTH_PASSWORD_DISABLED": "false"
+      },
+      "interaction": "Open the sign-in page. No provider request was sent.",
+      "sha256": "68bf926ad36d958a277230fd65c9a07b7f31cf6ccd893426a31d25e34546c210"
+    },
+    {
+      "file": "assets/features/sso-only-en-390.png",
+      "section": "Sign-in configurations",
+      "caption": "Microsoft as the only sign-in button",
+      "render": "production build, signed out",
+      "role": "signed out",
+      "language": "en",
+      "viewport_css_px": [
+        390,
+        844
+      ],
+      "image_px": [
+        488,
+        1055
+      ],
+      "entry": "/login",
+      "route_shown": "/login",
+      "configuration": {
+        "VITE_AUTH_PROVIDERS": "azure",
+        "VITE_AUTH_SCOPES": "openid email profile",
+        "VITE_AUTH_PASSWORD_DISABLED": "true"
+      },
+      "interaction": "Open the sign-in page. No provider request was sent.",
+      "sha256": "6c7aefd852fa90e15a4d3f1fc02bbfa9a96ca8f532b8ebc38c15c7d65ca8012d"
+    },
+    {
+      "file": "assets/features/sso-mixed-ar-360.png",
+      "section": "Sign-in configurations",
+      "caption": "Google, Microsoft and Okta next to email sign-in · narrow layout",
+      "render": "production build, signed out",
+      "role": "signed out",
+      "language": "ar",
+      "viewport_css_px": [
+        360,
+        844
+      ],
+      "image_px": [
+        450,
+        1055
+      ],
+      "entry": "/login",
+      "route_shown": "/login",
+      "configuration": {
+        "VITE_AUTH_PROVIDERS": "google,azure,custom:okta:Okta",
+        "VITE_AUTH_SCOPES": "openid email profile",
+        "VITE_AUTH_PASSWORD_DISABLED": "false"
+      },
+      "interaction": "Open the sign-in page. No provider request was sent.",
+      "sha256": "4ccaeb54d7787ac8a8f72e7c28017c19044f6b4f337342ea1b18b97472b4c97c"
+    },
+    {
+      "file": "assets/features/sso-only-ar-360.png",
+      "section": "Sign-in configurations",
+      "caption": "Microsoft as the only sign-in button · narrow layout",
+      "render": "production build, signed out",
+      "role": "signed out",
+      "language": "ar",
+      "viewport_css_px": [
+        360,
+        844
+      ],
+      "image_px": [
+        450,
+        1055
+      ],
+      "entry": "/login",
+      "route_shown": "/login",
+      "configuration": {
+        "VITE_AUTH_PROVIDERS": "azure",
+        "VITE_AUTH_SCOPES": "openid email profile",
+        "VITE_AUTH_PASSWORD_DISABLED": "true"
+      },
+      "interaction": "Open the sign-in page. No provider request was sent.",
+      "sha256": "d4a983870da73f6bb42f78ac544053ba5fcae383403191135df21917a045973e"
+    }
+  ]
+}

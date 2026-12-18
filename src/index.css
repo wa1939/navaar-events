@@ -1,0 +1,114 @@
+/* Navaar design tokens — warm paper, charcoal aubergine ink, vermilion accent, deep wine primary.
+   Fonts are self-hosted via @fontsource (SIL OFL) and imported in src/main.tsx. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+:root {
+    /* Palette */
+    --paper: 45 33% 97%;          /* #faf8f2 warm paper */
+    --paper-card: 45 40% 99%;     /* slightly lighter sheet for listings */
+    --ink: 255 22% 17%;           /* #282137 charcoal aubergine */
+    --ink-deep: 255 25% 10%;
+    --ink-soft: 255 15% 30%;
+    --ink-muted: 262 8% 45%;
+    --wine: 340 55% 28%;          /* accessible primary */
+    --wine-deep: 340 60% 20%;
+    --vermilion: 12 100% 61%;     /* #ff6038 accent — always with ink type */
+    --rust: 12 85% 40%;           /* vermilion as text on paper (AA) */
+    --ochre: 38 80% 32%;
+    --ochre-soft: 42 70% 86%;
+    --blush: 20 60% 90%;
+
+    /* Semantic */
+    --background: var(--paper);
+    --foreground: var(--ink);
+    --card: var(--paper-card);
+    --card-foreground: var(--ink);
+    --popover: var(--paper-card);
+    --popover-foreground: var(--ink);
+    --primary: var(--wine);
+    --primary-foreground: 45 40% 99%;
+    --secondary: var(--blush);
+    --secondary-foreground: var(--ink);
+    --muted: 42 30% 90%;
+    --muted-foreground: var(--ink-muted);
+    --accent: var(--vermilion);
+    --accent-foreground: var(--ink);
+    --destructive: 4 70% 40%;
+    --destructive-foreground: 45 40% 99%;
+    --border: 42 25% 85%;
+    --input: 42 25% 80%;
+    --ring: var(--wine);
+    --radius: 0.375rem;
+
+    /* Agenda classes — print-block colours */
+    --agenda-mandatory: var(--ink);
+    --agenda-mandatory-fg: 45 40% 99%;
+    --agenda-reserved: var(--wine);
+    --agenda-reserved-fg: 45 40% 99%;
+    --agenda-optional: var(--vermilion);
+    --agenda-optional-fg: var(--ink);
+    --agenda-break: var(--ochre-soft);
+    --agenda-break-fg: var(--ink);
+    --agenda-alert: var(--rust);
+    --agenda-alert-fg: 45 40% 99%;
+    --agenda-benefit: var(--blush);
+    --agenda-benefit-fg: var(--ink);
+
+    /* Shadows — flat, paper-like */
+    --shadow-card: 0 1px 0 hsl(255 22% 17% / 0.06), 0 10px 28px -18px hsl(255 22% 17% / 0.28);
+    --shadow-elevated: 0 2px 0 hsl(255 22% 17% / 0.06), 0 18px 40px -20px hsl(255 22% 17% / 0.35);
+
+    /* Host workspace */
+    --sidebar-background: var(--ink);
+    --sidebar-foreground: 45 40% 99%;
+    --sidebar-primary: var(--vermilion);
+    --sidebar-primary-foreground: var(--ink);
+    --sidebar-accent: var(--ink-soft);
+    --sidebar-accent-foreground: 45 40% 99%;
+    --sidebar-border: var(--ink-soft);
+    --sidebar-ring: var(--vermilion);
+  }
+
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter Variable', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  [dir="rtl"] body,
+  [dir="rtl"] {
+    font-family: 'IBM Plex Sans Arabic', 'Inter Variable', system-ui, sans-serif;
+  }
+}
+@layer utilities {
+  .shadow-card { box-shadow: var(--shadow-card); }
+  .shadow-elevated { box-shadow: var(--shadow-elevated); }
+  /* Editorial display type: tight, confident. Arabic keeps natural spacing. */
+  .font-display { font-family: 'Inter Variable', 'IBM Plex Sans Arabic', system-ui, sans-serif; letter-spacing: -0.035em; font-variant-numeric: tabular-nums; }
+  [dir="rtl"] .font-display { letter-spacing: 0; }
+  .rule { height: 1px; background: hsl(var(--ink) / 0.85); }
+  .rule-soft { height: 1px; background: hsl(var(--ink) / 0.14); }
+  .print-block { box-shadow: 4px 4px 0 0 hsl(var(--ink) / 0.9); }
+  .print-block-vermilion { box-shadow: 4px 4px 0 0 hsl(var(--vermilion)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* Keep the desktop menu in reach on longer programme pages. */
+@media(min-width:768px){#root:has(nav[aria-label].md\:block){padding-top:4.5rem}}
+[dir=rtl] :is(h1,h2,h3,.font-display,.uppercase){letter-spacing:normal;line-height:1.35}
+.safe-bottom {padding-bottom: max(.35rem,env(safe-area-inset-bottom));}
+.safe-top {padding-top: max(1.25rem,env(safe-area-inset-top));}
+button:focus-visible, a:focus-visible { outline: 3px solid #bf3d18; outline-offset: 3px; }
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
